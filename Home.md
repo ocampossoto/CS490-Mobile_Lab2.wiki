@@ -1,6 +1,8 @@
 # CS490 Mobile Lab 2
 For this lab assignment we had two parts. Part one was to use the example code given in class to get a Set Counter App. The second part was to create an app that recognizes faces and facial features using the Google’s Mobile Vision API’s. 
 
+[Source Code](https://github.com/ocampossoto/CS490-Mobile_Lab2)
+
 ## Part 1:
 For the first part I went ahead and downloaded the source code and did all the to TODO instructions.  Next, I proceeded to include the text view for the step counter. Here are screenshots of the App: 
 
